@@ -1,0 +1,58 @@
+[0]
+Rangu rangu tharalanni
+[4]
+Thongi thongi okkasari, chusthunna entila
+[9]
+Paina leni vennellantha
+[13]
+Nela medha kocchinattu, nuvvunte chudava
+[18]
+Manchu vana, nannu munchenanta
+[22]
+Vanavillu meedha illu kattenevvaranta
+[27]
+Ee lokamantha, ninnu chusenanta
+[32]
+Ey dishti ninnu thakakunda intilone dhachukunta
+[38]
+Rangu rangu tharalanni
+[42]
+Thongi thongi okkasari, chusthunna entila
+[47]
+Aa paina leni vennellantha
+[51]
+Nela medha kocchinattu, nuvvunte chudava
+
+[58]
+Chinni gundelo, anni aashala
+[63]
+Inka enni dachinavo, dani lopala
+[68]
+Ey oohalo ila, thelave ala
+[73]
+Vinthalenno chuputhane, naatho raa ila
+[79]
+Chinni gundelo, anni aashala
+[84]
+Inka enni dachinavo, dani lopala
+[89]
+Naa oohalo ila, thelave ala
+[94]
+Vinthalenno chuputhanu, ningi nela ayyane ila
+
+[110]
+Enthandhamo, nee lokame
+[115]
+Enthaina ee haayi, kalane kadha
+[120]
+Nee rakane, naako kala
+[125]
+Kalalevo nijamedho, thelchedhela
+[130]
+Ey haddhulo, aapane leni
+[134]
+Premante, needhe kadha
+[139]
+Oh gundelo, dachaleni
+[144]
+Aa premanicchindhi, nuvve kadha
